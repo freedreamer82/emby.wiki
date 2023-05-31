@@ -1,6 +1,6 @@
 # Welcome to EMBY
 
-TODO
+sorry Wiki is in progress... 
 
 
 # EMBY String
